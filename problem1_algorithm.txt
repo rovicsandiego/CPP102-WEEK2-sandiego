@@ -1,0 +1,23 @@
+# ACTIVITY 1
+Step 1: Start.
+Step 2: Ask the user to enter the first number. Store it as num1.
+Step 3: Ask the user to enter the second number. Store it as num2.
+Step 4: Compute sum = num1 + num2.
+Step 5: Display sum.
+Step 6: End.
+
+# ACTIVITY 2
+Step 1: Start.
+Step 2: Ask the user to enter the score 1. Store it as score1.
+Step 3: Ask the user to enter the score 2. Store it as score2.
+Step 4: Compute average = (score1 + score2 + score 3).
+Step 5: Display average.
+Step 6: End.
+
+# ACTIVITY 3
+Step 1: Start.
+Step 2: Ask for number.
+Step 3: Check if number MOD 2 equals 0.
+Step 4: If yes, display "Even".
+Step 5: If no, display "Odd".
+Step 6: End.

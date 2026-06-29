@@ -1,0 +1,7 @@
+#ACTIVITY 1
+START
+INPUT num1
+INPUT num2
+PROCESS sum = sum1 + sum2
+DISPLAY sum
+End
